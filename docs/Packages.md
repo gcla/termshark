@@ -61,6 +61,12 @@ nix-channel --update
 nix-env -iA nixpkgs.termshark
 ```
 
+## openSUSE
+
+```bash
+sudo zypper install termshark
+```
+
 ## SnapCraft
 
 Thanks to [mharjac](https://github.com/mharjac)
